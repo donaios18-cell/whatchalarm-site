@@ -162,18 +162,26 @@
         <figcaption>Alarm set</figcaption>
       </figure>
       </div>
-      <ol><li>Open WhatchAlarm on the watch and turn the Digital Crown to pick your <strong>latest wake-up time</strong>.</li><li>Tap <strong>Window</strong> to choose how long before that time it may wake you: 10, 15, 20 or 30 minutes. 20 minutes is a good start.</li><li><strong>Sound</strong> — leave it on if you want sound at the end (see <a href="#wake">How it wakes you</a>).</li><li>Tap <strong>Start</strong>. The screen shows <strong>Alarm set</strong>, the day and time, and the window.</li></ol>
+      <ol><li>Open WhatchAlarm on the watch and turn the Digital Crown to pick your <strong>latest wake-up time</strong>.</li><li>Tap <strong>Window</strong> to choose how long before that time it may wake you: 10, 15, 20 or 30 minutes. 20 minutes is a good start.</li><li><strong>Sound</strong> — leave it on if you want sound at the end (see <a href="#wake">How it wakes you</a>).</li><li>Tap <strong>Start</strong>. The watch shows the time once more and how long is left; check it and tap <strong>Set alarm</strong>. The screen shows <strong>Alarm set</strong>, the day and time, and the window.</li></ol>
       <p>To cancel before it rings:</p>
       <ol class="path"><li><span>Manage</span></li><li><span>Stop Alarm</span></li></ol>
 
       <h3>Every week: a schedule</h3>
       <p>On the watch, tap <strong>Schedule</strong> at the bottom of the main screen. Turn on the days you want, each with its own time. On a weekday, <strong>Use for Mon–Fri</strong> copies that time to all five weekdays.</p>
-      <p>A scheduled alarm rings on those days by itself. To skip a single morning, open WhatchAlarm when that alarm is set and tap <strong>Manage → Skip this alarm</strong>; the schedule stays on.</p>
+      <p>A scheduled alarm rings on those days by itself.</p>
+
+      <h3>Changing or skipping one morning</h3>
+      <p>On the watch, while the alarm is set: Manage → Change time for this day moves just that morning to another time. Manage → Skip this alarm skips it; the skipped morning stays on the main screen, and one tap on it puts it back. Your schedule for the other days is never touched.</p>
 
       <h3>The smart part needs one tap a day</h3>
       <p>Apple only lets a watch app prepare its night-time session while the app is open on screen, and no more than about a day and a half ahead. So:</p>
       <ul><li><strong>The alarm itself rings with no taps from you</strong>: six alarms are set up ahead. If the app isn’t opened for several days in a row, the last one tells you: “Time to get up. Open WhatchAlarm today, or your next alarms won’t ring.” Open the app and the reserve is full again.</li><li><strong>The smart part</strong> (finding a lighter moment) switches on whenever you open WhatchAlarm within a day of the alarm.</li><li><strong>In the morning</strong>, when you stop the alarm, the watch shows a notification: “Switch on your smart alarm”. Tap it and tomorrow is ready.</li><li>If you didn’t tap it in the morning, an <strong>evening reminder</strong> asks again. Tapping it opens the app, and that's enough. Pick its time when the watch is on your wrist, not on the charger:</li></ul>
       <ol class="path"><li><span>Settings</span></li><li><span>Evening reminder</span></li></ol>
+
+      <h3>Why it works this way</h3>
+      <p>WhatchAlarm does everything Apple Watch lets an app do. Some of what it asks of you comes from Apple’s rules for watch apps, not from our design.</p>
+      <ul><li><strong>One tap a day.</strong> An app may prepare its night-time session only while it is open on screen, and no more than about a day and a half ahead. So the smart part can’t switch itself on: the watch asks for a tap in the morning and reminds you in the evening.</li><li><strong>A window of 30 minutes at most.</strong> That is how long Apple lets the night-time session run.</li><li><strong>Open the app every few days.</strong> Outside that session an app can wake you only with notifications, and it may keep no more than 64 waiting. So the alarm is set up six alarms ahead, and the last of them asks you to open the app.</li><li><strong>Sound and Focus.</strong> No app can play sound while the watch is in Silent Mode, and a Focus holds back every app you haven’t allowed in it.</li><li><strong>Vibration for a few minutes, then sound.</strong> The watch can vibrate for an app only during that same session, so vibration stops some 7–10 minutes after your deadline; from then on only sound is left. And for a notification the watch plays its own short sound, which an app cannot replace or make louder — its loudness is the watch’s own volume setting.</li></ul>
+      <p>Apple’s own Alarm app is part of the system, so the first three rules don’t apply to it. They apply to every other alarm app on the watch.</p>
     </div>
   </section>
 
@@ -186,28 +194,49 @@
         <h3>Early wake: eased up</h3>
         <div class="strip" aria-hidden="true"><div class="bars"><i style="height:14%"></i><i style="height:18%"></i><i style="height:22%"></i><i style="height:26%"></i><i style="height:30%"></i><i style="height:34%"></i><i style="height:38%"></i><i style="height:42%"></i><i style="height:46%"></i><i style="height:50%"></i><i style="height:54%"></i><i style="height:58%"></i><i style="height:78%"></i><i style="height:78%"></i><i style="height:78%"></i><i style="height:78%"></i><i style="height:78%"></i><i style="height:78%"></i><i style="height:78%"></i><i style="height:78%"></i></div><div class="strip-axis"><span>0</span><span>1</span><span>2</span><span>3</span><span>4</span><span>5 min</span></div></div>
         <div class="strip-key"><span><i></i>vibration</span></div>
-        <p>You're already close to waking, so it starts with <strong>taps on the wrist that build up over three minutes</strong>. Still asleep? The vibration firms up to the strength you chose in <strong>Settings → Wake-up strength</strong> (Gentle, Standard or Strong). <strong>No sound</strong> at this stage.</p>
+        <p>You're already close to waking, so it starts with <strong>taps on the wrist that build up over three minutes</strong>. Still asleep? The vibration firms up to the strength you chose in <strong>Settings → Wake-up strength</strong> (Gentle, Standard or Strong). <strong>No alarm sound</strong> at this stage; if Silent Mode is off, the watch adds its own quiet beep to each tap.</p>
         <p>If you still haven't stopped it when your set time comes, it switches to the full-strength wake.</p>
       </div>
       <div class="wake deadline">
         <p class="tag">Your set time reached</p>
-        <h3>Deadline: full strength</h3>
+        <h3>Deadline: a build-up, then full strength</h3>
         <div class="strip" aria-hidden="true"><div class="bars"><i style="height:100%"></i><i style="height:100%"></i><i style="height:100%"></i><i style="height:100%"></i><i style="height:100%"></i><i style="height:100%"></i><i style="height:100%"></i><i style="height:100%"></i><i class="snd" style="height:100%"></i><i class="snd" style="height:100%"></i><i class="snd" style="height:100%"></i><i class="snd" style="height:100%"></i><i class="snd" style="height:100%"></i><i class="snd" style="height:100%"></i><i class="snd" style="height:100%"></i><i class="snd" style="height:100%"></i><i class="snd" style="height:100%"></i><i class="snd" style="height:100%"></i><i class="snd" style="height:100%"></i><i class="snd" style="height:100%"></i></div><div class="strip-axis"><span>0</span><span>1</span><span>2</span><span>3</span><span>4</span><span>5 min</span></div></div>
         <div class="strip-key"><span><i></i>vibration</span><span><i class="snd"></i>sound</span></div>
-        <p>No easing in — you're out of time. The <strong>strongest vibration the watch has, back to back, from the first second</strong>. <strong>Two minutes later sound joins in</strong>, and it keeps going until you stop it.</p>
+        <p>If no lighter moment was found, the watch wakes you by your deadline, and builds up to it so the wake isn’t abrupt: Gentle starts 1½ minutes before, Standard 1 minute before, with taps that grow into vibration; Strong goes straight to full strength at the deadline. At the deadline itself, in every mode: the strongest vibration, back to back. Two minutes later sound joins in. It keeps going for 10, 15 or 20 minutes, as set on the watch (Settings → Keep ringing for); vibration lasts the first 7–10 of them, then only sound.</p>
       </div>
     </div>
 
     <div class="g-body">
+      <h3>Wake-up strength, step by step</h3>
+      <p><strong>It always starts gently</strong></p>
+      <p>When the watch notices light sleep, it starts with taps, in every mode, for three minutes:</p>
+      <ul><li>minute 1: a single tap every 30 s</li><li>minute 2: a double tap every 20 s</li><li>minute 3: a double tap every 10 s</li></ul>
+      <p><strong>If you are still asleep</strong></p>
+      <p>It carries on in the chosen mode until you stop the alarm:</p>
+      <ul><li>Gentle: a tap with a buzz every 20 s</li><li>Standard: a tap with a buzz every 10 s</li><li>Strong: a strong buzz every 5 s</li></ul>
+      <p><strong>If no light sleep was found</strong></p>
+      <p>The watch wakes you by your deadline and builds up to it.</p>
+      <p>Gentle starts 1½ minutes before:</p>
+      <ul><li>30 s: a single tap every 10 s</li><li>20 s: a double tap every 5 s</li><li>20 s: a tap with a buzz every 5 s</li><li>20 s: a strong buzz every 5 s</li></ul>
+      <p>Standard starts 1 minute before:</p>
+      <ul><li>15 s: a single tap every 5 s</li><li>15 s: a double tap every 5 s</li><li>15 s: a tap with a buzz every 5 s</li><li>15 s: a strong buzz every 5 s</li></ul>
+      <p>Strong has no build-up: a strong buzz right at the deadline.</p>
+
       <h3>When it starts with sound straight away</h3>
-      <p>The watch can vibrate for WhatchAlarm only while the app's night session is running, and Apple limits that session to about 30 minutes. With a <strong>30-minute window</strong> the whole session is spent looking for lighter sleep, so it ends right at your set time; after that the app can wake you only with notifications, which is why sound starts at once. The same happens if you <strong>haven't opened WhatchAlarm on the watch within a day of the alarm</strong>: then there's no night session at all.</p>
+      <p>The watch can vibrate for WhatchAlarm only while the app's night session is running, and Apple limits that session to about 30 minutes. With a <strong>30-minute window</strong> the whole session is spent looking for lighter sleep, so it ends right at your set time; after that the app can wake you only with notifications, which is why sound starts at once. The same happens if you <strong>haven't opened WhatchAlarm on the watch within a day of the alarm</strong>: then there's no night session at all. In both cases two silent taps come before the first sound, 20 and 10 seconds ahead.</p>
       <p>For vibration first, keep the window at <strong>20 minutes or less</strong>.</p>
 
       <h3>Sound and Silent Mode</h3>
-      <p>Sound needs two things: <strong>Sound</strong> switched on in WhatchAlarm, and the watch <strong>not in Silent Mode</strong> (the bell in the watch's Control Center). In Silent Mode Apple Watch lets no app play sound — Apple's own alarm included — so WhatchAlarm wakes you by vibration alone.</p>
+      <p>The alarm sound only ever comes at your deadline, never before it. It needs two things: the Sound switch in WhatchAlarm on the watch, and Silent Mode on the watch itself turned off (the bell in the watch’s Control Center). If you keep your watch in Silent Mode, WhatchAlarm wakes you by vibration alone: Apple Watch lets no app play sound in that mode (Apple’s own alarm sounds in it only while the watch is charging).</p>
 
+
+      <h3>Loud alarm sound</h3>
+      <p>For a notification the watch plays only its own short sound. WhatchAlarm can also play its own, louder sound through the watch speaker, 2 minutes after your deadline, on days when the smart part is on. It is off by default: on the watch open Settings → Loud alarm sound → Volume and test, set the volume with the Digital Crown, tap Test, and switch it on once you hear it. Limits set by Apple: it needs Apple Watch Series 10, Ultra 2, SE 3 or later with watchOS 11 (not Series 9 or earlier); it does not play while the watch is charging; with headphones connected the sound goes to them; and it uses the watch’s media volume, which is separate from the alert volume. Ten minutes of sound from the speaker costs about an hour of battery. On other watches the alarm works in full: it wakes you with vibration and the short notification sound. Only the loud sound is unavailable.</p>
       <h3>Stopping it</h3>
       <p>Tap <strong>Stop for today</strong> in WhatchAlarm, or tap the alarm notification. Only this morning’s alarm stops: your schedule for the other days stays on.</p>
+
+      <h3>If the watch is on its charger</h3>
+      <p>By default the alarm rings wherever the watch is. If you sometimes leave without it, switch off Settings → Wake on the charger on the watch: an alarm whose watch is charging at wake-up time then stays quiet and says so in History. It can check this only on days when the smart part was switched on.</p>
     </div>
   </section>
 
@@ -234,7 +263,7 @@
     <h2>Settings on the watch</h2>
     <div class="g-body">
       <ol class="path"><li><span>WhatchAlarm</span></li><li><span>Settings</span></li></ol>
-      <dl class="settings-list"><div><dt>Time format</dt><dd>Automatic, 12-hour or 24-hour.</dd></div><div><dt>Wake-up strength</dt><dd>How firmly an early wake carries on after its first taps: Gentle, Standard or Strong. At your set time it always wakes at full strength.</dd></div><div><dt>Evening reminder</dt><dd>On or off, and its time.</dd></div><div><dt>Diagnostics</dt><dd>A log of what the alarm did and why. It stays on the watch unless you tap <strong>Send log</strong> yourself — handy if you contact us about a problem.</dd></div></dl>
+      <dl class="settings-list"><div><dt>Time format</dt><dd>Automatic, 12-hour or 24-hour.</dd></div><div><dt>Wake-up strength</dt><dd>How firmly an early wake carries on after its first taps, and how gradually the alarm builds up to your set time: Gentle, Standard or Strong. <strong>How do they differ?</strong> on the watch explains each step.</dd></div><div><dt>Keep ringing for</dt><dd>How long the alarm goes on after your deadline. Vibration lasts the first 7–10 minutes; after that only sound. With sound off, a longer time adds nothing. Applies to the nearest alarm.</dd></div><div><dt>Loud alarm sound</dt><dd>The app’s own, louder sound through the watch speaker: 2 minutes after your deadline, on days when the smart part is on. Needs Apple Watch Series 10, Ultra 2, SE 3 or later with watchOS 11. It does not play while the watch is charging, and goes to headphones if they are connected. Set the volume in Volume and test first.</dd></div><div><dt>Wake on the charger</dt><dd>Off: if the watch is on its charger at wake-up time, the alarm stays quiet. This works on days when the smart part was switched on; an alarm rung by notifications alone still rings.</dd></div><div><dt>Evening reminder</dt><dd>On or off, and its time.</dd></div><div><dt>Diagnostics</dt><dd>A log of what the alarm did and why. It stays on the watch unless you tap <strong>Send to iPhone</strong> yourself — handy if you contact us about a problem.</dd></div></dl>
       <p><strong>History</strong> on the main screen shows your last two weeks: when it woke you, and whether it was early (movement or heart rate) or at your set time.</p>
     </div>
   </section>
@@ -244,6 +273,7 @@
     <div class="g-split">
       <div class="g-body">
         <p>WhatchAlarm is free for <strong>60 days</strong>, with everything included. After that, a <strong>single purchase</strong> unlocks it for good — not a subscription, nothing renews.</p>
+        <p>The watch warns you <strong>3 days</strong> before the free period ends, and again on the day. After it ends, alarms stop ringing until the app is unlocked; once you buy it on the iPhone, open WhatchAlarm on the watch and your schedule comes back.</p>
         <p>Buy any time in the iPhone app:</p>
         <ol class="path"><li><span>Setup guide &amp; settings</span></li><li><span>Purchase</span></li></ol>
         <p>Bought it before, on a new phone or after reinstalling? Tap <strong>Already bought it? Restore purchase</strong>. It always tells you the result:</p>
@@ -260,7 +290,7 @@
     <h2>Alarm not waking you?</h2>
     <p class="section-lede">Check these in order.</p>
     <div class="g-body">
-      <ol class="checks"><li><span>WhatchAlarm is allowed in <strong>Settings → Focus → Sleep → Apps</strong> (<a href="#setup">step 3</a>).</span></li><li><span>The watch was on your wrist and charged.</span></li><li><span>The alarm was set (<strong>Start</strong>) or scheduled on the watch.</span></li><li><span>Access was allowed <strong>on the watch itself</strong> (<a href="#setup">step 2</a>).</span></li><li><span>No sound? The watch is probably in Silent Mode — that's expected, it wakes you by vibration.</span></li></ol>
+      <ol class="checks"><li><span>WhatchAlarm is allowed in <strong>Settings → Focus → Sleep → Apps</strong> (<a href="#setup">step 3</a>).</span></li><li><span>The watch was on your wrist and charged.</span></li><li><span>The alarm was set (<strong>Start</strong>) or scheduled on the watch.</span></li><li><span>Access was allowed <strong>on the watch itself</strong> (<a href="#setup">step 2</a>).</span></li><li><span>No sound? The watch is probably in Silent Mode — that's expected, it wakes you by vibration. Sound there but quiet? Raise the alert volume in the watch’s settings (Sounds &amp; Haptics).</span></li><li><span>A red line on the watch says notifications are off? Then the alarm can’t ring at all. Turn them on in the Watch app on your iPhone: <strong>Notifications → WhatchAlarm</strong>.</span></li></ol>
       <div class="callout"><strong>Keep a backup alarm for anything that truly matters</strong> — a flight, an exam, medication. Like any alarm that depends on a watch being worn and charged, WhatchAlarm shouldn't be your only one for those.</div>
     </div>
   </section>
