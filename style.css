@@ -452,7 +452,7 @@ footer.site nav { display: flex; gap: 20px; flex-wrap: wrap; }
 /* ---------- language switcher ---------- */
 
 .masthead .wordmark { margin-right: auto; }
-.masthead nav.langs { gap: 11px; font-size: 12px; padding-left: 16px; border-left: 1px solid var(--rule-strong); }
+.masthead nav.langs { gap: 11px; flex-wrap: wrap; font-size: 12px; padding-left: 16px; border-left: 1px solid var(--rule-strong); }
 .masthead nav.langs a[aria-current] { color: var(--ink); }
 
 @media (max-width: 560px) {
